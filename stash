@@ -1,0 +1,4 @@
+git clone https://github.com/rawnaldclark/Stash.git
+cd Stash
+./gradlew assembleDebug
+# APK lands in app/build/outputs/apk/debug/
